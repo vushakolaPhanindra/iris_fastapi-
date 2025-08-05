@@ -1,0 +1,23 @@
+# Ignore Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore model file if you don’t want to commit large files
+app/iris_model.pkl
+
+# VSCode / editor settings
+.vscode/
+.idea/
+
+# macOS & Windows junk
+.DS_Store
+Thumbs.db
+
+# Virtual environment folder
+venv/
+.env/
+
+# Docker cache
+*.egg-info/

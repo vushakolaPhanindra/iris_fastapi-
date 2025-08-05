@@ -1,0 +1,3 @@
+In this project, I built and deployed a machine learning model to predict Iris flower species from measurements.
+I trained a Decision Tree classifier using scikit-learn, then deployed it as a REST API with FastAPI.
+Through this, I learned how to serve ML models, create interactive API docs, and apply best practices like containerization.
