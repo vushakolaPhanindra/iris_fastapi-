@@ -38,17 +38,19 @@ It serves as a lightweight, scalable demonstration of deploying ML models using 
 
 ### 1️⃣ Clone the repository
 ```bash
-git clone https://github.com/<your-username>/iris-fastapi.git
-cd iris-fastapi
+git clone https://github.com/vushakolaPhanindra/iris-fastapi.git
+cd iris-fastapi bash
 2️⃣ Install dependencies
-pip install -r requirements.txt
-
+pip install -r requirements.txt 
+```
 3️⃣ Train and save the model
+```bash
 python model_training.py
-
+```
 4️⃣ Run the FastAPI application
+```bash
 uvicorn main:app --reload
-
+```
 5️⃣ Open the API documentation
 
 Visit:
@@ -90,5 +92,3 @@ focusing on deploying machine learning models efficiently using FastAPI.
 
 👨‍💻 Developed by: Vushakola Phanindra
 🔗 LinkedIn: linkedin.com/in/vushakola-phanindra-144319298
-
-💻 GitHub: github.com/vushakolaPhanindra
